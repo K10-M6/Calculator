@@ -1,7 +1,7 @@
 const express = require('express');
 const path = require('path');
 const app = express();
-const port = 2000;
+const port = inicio;
 
 app.use(express.json());
 
@@ -34,7 +34,6 @@ app.post('/calcular', (req, res) => {
     default:
       return res.status(400).json({ error: 'Operación no válida' });
   }
-
   res.json({ resultado });
 });
 
